@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 480px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e40af;
+        }
+
+        p {
+            text-align: center;
+            color: #64748b;
+        }
+
+        label {
+            display: block;
+            margin: 20px 0 8px;
+            font-weight: bold;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 13px;
+            border-radius: 7px;
+            font-size: 16px;
+        }
+
+        select {
+            border: 1px solid #cbd5e1;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            margin-top: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        #output {
+            margin-top: 25px;
+            padding: 18px;
+            border-radius: 8px;
+            background: #f1f5f9;
+            min-height: 55px;
+            color: #1e293b;
+        }
+
+        .error {
+            color: #b91c1c;
+            background: #fee2e2;
+            padding: 12px;
+            border-radius: 6px;
+        }
+
+        .weather-result {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Weather Dashboard</h1>
+
+        <p>Check the current weather in different cities.</p>
+
+        <label for="city">Select a City:</label>
+
+        <select id="city">
+            <option value="14.5995,120.9842">Manila</option>
+            <option value="51.5072,-0.1276">London</option>
+            <option value="35.6762,139.6503">Tokyo</option>
+        </select>
+
+        <button id="fetchButton">Fetch Weather</button>
+
+        <div id="output" aria-live="polite">
+            Weather information will appear here.
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
